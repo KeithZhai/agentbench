@@ -39,7 +39,7 @@ so anyone can clone the repo and recompute every number.
 flowchart LR
     subgraph CI["⏰ GitHub Actions · 6h cron"]
         A[benchmark workflow] --> B[interleaved runner]
-        B --> C[latency suite<br/>6 browser providers]
+        B --> C[latency suite<br/>7 browser providers]
         B --> D[stealth gauntlet<br/>7 fingerprint checks]
         B --> E[sandbox suite<br/>3 sandbox providers]
     end
@@ -162,7 +162,7 @@ disclose your SDK version and plan tier. Full rules:
 
 ## Roadmap
 
-- [x] 6 browser providers: Solari, Browserbase, Steel, Kernel, Hyperbrowser, Anchor
+- [x] 7 browser providers: Solari, Browserbase, Steel, Kernel, Hyperbrowser, Anchor, TinyFish
 - [x] 3 sandbox providers: Solari, E2B, Daytona (Modal: no Node SDK — listed as not measured)
 - [x] Self-hosted control page (Vercel) + in-page PerformanceNavigationTiming isolation
 - [x] Stealth gauntlet: 7 self-contained fingerprint checks

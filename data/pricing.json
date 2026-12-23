@@ -63,6 +63,14 @@
       "free_tier": { "monthly_credits_usd": 5, "concurrent_browsers": 5 },
       "plans_usd_per_month": { "starter": 50, "team": 500, "growth": 2000 },
       "note": "Infrastructure pricing (usage without tasks): $0.01/browser creation + $0.05/browser hour; Anchor Proxy $8/GB ($0.2/GB egress proxyless or BYO); AI steps $0.01-$0.10/step. Task-based plans charge 0.1 credits per completed task ($1.00/credit overage). Homepage also lists a Team tier at $500/mo not shown in the docs pricing table."
+    },
+    "tinyfish": {
+      "session_hour_usd": null,
+      "per_session_usd": null,
+      "last_verified": null,
+      "source": "https://www.tinyfish.ai/pricing",
+      "unit": null,
+      "note": "Not yet verified by a maintainer; added with nulls per this file's rule."
     }
   },
   "sandbox": {

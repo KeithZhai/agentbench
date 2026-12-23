@@ -5,6 +5,7 @@ import { SteelProvider } from "./steel.js";
 import { KernelProvider } from "./kernel.js";
 import { HyperbrowserProvider } from "./hyperbrowser.js";
 import { AnchorProvider } from "./anchor.js";
+import { TinyFishProvider } from "./tinyfish.js";
 
 /**
  * Registry of built-in browser providers. Adding a provider = implementing
@@ -18,6 +19,7 @@ export const BROWSER_PROVIDERS: BrowserProviderAdapter[] = [
   new KernelProvider(),
   new HyperbrowserProvider(),
   new AnchorProvider(),
+  new TinyFishProvider(),
 ];
 
 export function resolveProviders(names: string[]): {

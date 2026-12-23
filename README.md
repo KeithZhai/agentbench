@@ -11,7 +11,7 @@
 [![GitHub Actions](https://img.shields.io/badge/cron-every%206h-2088FF?style=flat-square&logo=githubactions&logoColor=white)](.github/workflows/benchmark.yml)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4?style=flat-square)](CONTRIBUTING.md)
-[![providers](https://img.shields.io/badge/browser%20providers-6-5eead4?style=flat-square)](#providers)
+[![providers](https://img.shields.io/badge/browser%20providers-7-5eead4?style=flat-square)](#providers)
 [![sandboxes](https://img.shields.io/badge/sandbox%20providers-3-e879f9?style=flat-square)](#providers)
 
 </div>
@@ -86,7 +86,7 @@ overhead.
 
 | Primitive | Providers | Status |
 |---|---|---|
-| 🌐 Browser | Solari · Browserbase · Steel · Kernel · Hyperbrowser · Anchor | 6 adapters |
+| 🌐 Browser | Solari · Browserbase · Steel · Kernel · Hyperbrowser · Anchor · TinyFish | 7 adapters |
 | 📦 Sandbox | Solari · E2B · Daytona | 3 adapters |
 | 🖥 Desktop | — | roadmap (Modal listed *not measured* — no Node SDK) |
 
